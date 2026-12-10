@@ -258,7 +258,7 @@ section[id] { scroll-margin-top: 84px; }
 .creative-media { min-height: 50px; }
 /* MUSIC IMAGE SIZE */
 .creative-media {
-    width: 75%;
+    width: 100%;
     height: 600px; /* CHANGE IMAGE HEIGHT HERE */
     overflow: hidden;
 }
