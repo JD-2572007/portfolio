@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic page information and responsive layout settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Joseph Daniel J — Computer Technology student, programmer, music composer and electronics enthusiast.">
+    <meta name="theme-color" content="#090516">
+    <title>Joseph Daniel J | Portfolio</title>
+ 
+    <!-- Google Fonts: clean modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+ 
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Subtle cosmic background effects -->
+    <div class="space-glow space-glow-one" aria-hidden="true"></div>
+    <div class="space-glow space-glow-two" aria-hidden="true"></div>
+    <div class="space-stars" aria-hidden="true"></div>
+ 
+    <!-- Header and navigation -->
+    <header class="site-header" id="top">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="Joseph Daniel home">JD<span>.</span></a>
+ 
+            <!-- Mobile navigation toggle -->
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+ 
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#creative" class="nav-link">Creative</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#certificates" class="nav-link">Certificates</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+        </nav>
+    </header>
+ 
+    <main>
+        <!-- HERO: add your portrait at assets/profile/profile.jpg -->
+        <section class="hero section container" id="home">
+            <div class="hero-copy reveal">
+                <p class="eyebrow"><span class="status-dot"></span> COMPUTER TECHNOLOGY STUDENT · FRESHER</p>
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1>Joseph Daniel <span>J.</span></h1>
+                <h2 class="hero-role">Developer <span>·</span> Tech Enthusiast <span>·</span> Programmer</h2>
+                <p class="hero-description">
+                    I enjoy building software, exploring how technology works, composing music,
+                    and experimenting with electronics and IoT. I'm beginning my journey in IT
+                    with a growing interest in cybersecurity.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+                    <a class="button button-ghost" href="#contact">Get in touch</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/JD-2572007" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <a href="https://linkedin.com/in/joseph-daniel-psgcas" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                    <a href="mailto:josephdanieljd2007@gmail.com">Email ↗</a>
+                </div>
+            </div>
+ 
+            <div class="hero-visual reveal">
+                <div class="portrait-frame">
+                    <!-- Replace profile.jpg with your professional photograph. -->
+                    <img src="assets/profile.jpeg" alt="Portrait of Joseph Daniel J"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+                    <div class="portrait-fallback" style="display:none;">JD<span>.</span></div>
+                    <div class="portrait-orbit orbit-one"></div>
+                    <div class="portrait-orbit orbit-two"></div>
+                    <div class="portrait-caption">
+                        <span class="caption-pulse"></span>
+                        <span>Curious mind. Creative builder.</span>
+                    </div>
+                </div>
+                <div class="floating-chip chip-code">{"code": "create"}</div>
+                <div class="floating-chip chip-cyber">⌁ Cybersecurity</div>
+                <div class="floating-chip chip-music">♫ Music & sound</div>
+            </div>
+        </section>
+ 
+        <!-- ABOUT: concise professional introduction -->
+        <section class="section container" id="about">
+            <div class="section-heading reveal">
+                <p class="eyebrow">01 / ABOUT ME</p>
+                <h2>Curiosity drives <span>everything I build.</span></h2>
+            </div>
+            <div class="about-grid">
+                <article class="glass-card about-card reveal">
+                    <p>
+                        I'm a B.Sc. Computer Technology student at PSG College of Arts and Science,
+                        interested in the wider world of information technology. I enjoy programming,
+                        exploring technical concepts in depth, and solving problems by understanding
+                        how things work.
+                    </p>
+                    <p>
+                        Alongside software development, I compose music and play keyboard at events.
+                        I also enjoy hands-on electronics and IoT projects, from experimenting with
+                        soundbars to building robotic ideas. My long-term direction is to grow in IT
+                        and gradually move towards cybersecurity.
+                    </p>
+                    <p>
+                        I learn by experimenting, building, breaking, fixing and improving.
+                    </p>
+                </article>
+                <div class="about-facts">
+                    <div class="glass-card fact-card reveal">
+                        <span class="fact-icon">⌘</span>
+                        <strong>Programming</strong>
+                        <small>Building and exploring software</small>
+                    </div>
+                    <div class="glass-card fact-card reveal">
+                        <span class="fact-icon">◈</span>
+                        <strong>Cybersecurity</strong>
+                        <small>Growing long-term interest</small>
+                    </div>
+                    <div class="glass-card fact-card reveal">
+                        <span class="fact-icon">♫</span>
+                        <strong>Music</strong>
+                        <small>Composition and keyboard</small>
+                    </div>
+                    <div class="glass-card fact-card reveal">
+                        <span class="fact-icon">⌁</span>
+                        <strong>Electronics & IoT</strong>
+                        <small>Hands-on hobby projects</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+ 
+        <!-- SKILLS: stars are the self-ratings supplied by Joseph -->
+        <section class="section container" id="skills">
+            <div class="section-heading reveal">
+                <p class="eyebrow">02 / TECHNICAL SKILLS</p>
+                <h2>Tools I use to <span>turn ideas into reality.</span></h2>
+                <p class="section-intro">The star ratings below are my own self-assessment.</p>
+            </div>
+ 
+            <div class="skills-grid">
+                <article class="glass-card skill-panel reveal">
+                    <h3>Programming languages</h3>
+                    <div class="skill-row"><span>C</span><span class="stars" aria-label="5 out of 5">★★★★★</span></div>
+                    <div class="skill-row"><span>C++</span><span class="stars" aria-label="4 out of 5">★★★★<i>★</i></span></div>
+                    <div class="skill-row"><span>Python</span><span class="stars" aria-label="5 out of 5">★★★★★</span></div>
+                    <div class="skill-row"><span>Java</span><span class="stars" aria-label="4 out of 5">★★★★<i>★</i></span></div>
+                    <div class="skill-row"><span>PHP</span><span class="stars" aria-label="5 out of 5">★★★★★</span></div>
+                    <div class="skill-row"><span>.NET / C#</span><span class="stars" aria-label="4 out of 5">★★★★<i>★</i></span></div>
+                </article>
+ 
+                <article class="glass-card skill-panel reveal">
+                    <h3>Web & data</h3>
+                    <div class="skill-row"><span>HTML</span><span class="stars" aria-label="4 out of 5">★★★★<i>★</i></span></div>
+                    <div class="skill-row"><span>CSS</span><span class="stars" aria-label="4 out of 5">★★★★<i>★</i></span></div>
+                    <div class="skill-row"><span>JavaScript</span><span class="stars" aria-label="4 out of 5">★★★★<i>★</i></span></div>
+                    <div class="skill-row"><span>SQL / DBMS</span><span class="stars" aria-label="4 out of 5">★★★★<i>★</i></span></div>
+                </article>
+ 
+                <article class="glass-card skill-panel reveal">
+                    <h3>Platforms & workflow</h3>
+                    <div class="skill-row"><span>Linux</span><span class="stars" aria-label="5 out of 5">★★★★★</span></div>
+                    <div class="skill-row"><span>Git / GitHub</span><span class="stars" aria-label="5 out of 5">★★★★★</span></div>
+                    <div class="skill-tags">
+                        <span>Error solving</span><span>Electronics</span><span>IoT hobby projects</span>
+                        <span>Game development</span><span>Music composition</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+ 
+
+<!-- PROJECTS: slideshow images are managed in script.js -->
+<section class="section container" id="projects">
+
+    <div class="section-heading reveal">
+        <p class="eyebrow">03 / SELECTED PROJECTS</p>
+        <h2>Things I've <span>built and explored.</span></h2>
+        <p class="section-intro">
+            Hover over a project image to make its slideshow move faster.
+            Select "View gallery" to explore every image.
+        </p>
+    </div>
+
+    <div class="projects-grid">
+
+        <!-- PROJECT 01: SKYTHON -->
+        <article class="glass-card project-card reveal">
+
+            <div class="project-media slideshow" data-gallery="skython">
+                <img class="slide-image"
+                     src="assets/projects/skython/skython.png"
+                     alt="SKYTHON loading screen">
+
+                <div class="slide-overlay">
+                    <span>PYTHON · PYGAME</span>
+                    <span class="slide-counter">1 / 5</span>
+                </div>
+
+                <button class="slide-arrow slide-prev" type="button"
+                        aria-label="Previous SKYTHON image">‹</button>
+
+                <button class="slide-arrow slide-next" type="button"
+                        aria-label="Next SKYTHON image">›</button>
+
+                <div class="slide-dots"></div>
+            </div>
+
+            <div class="project-content">
+                <div class="project-topline">
+                    <span class="project-number">01</span>
+                    <span class="project-status">GitHub repository</span>
+                </div>
+
+                <h3>SKYTHON — Space Shooter</h3>
+
+                <p>
+                    A modular 2D space-shooter built with Python and Pygame,
+                    designed to be approachable for school students and
+                    beginners. I also composed music for the game and
+                    contributed graphical design using Blender.
+                </p>
+
+                <div class="tag-list">
+                    <span>Python</span>
+                    <span>Pygame</span>
+                    <span>FL Studio</span>
+                    <span>Blender</span>
+                </div>
+
+                <div class="project-actions">
+                    <a href="https://github.com/inizh/Space_Shooter"
+                       target="_blank" rel="noopener noreferrer">
+                        GitHub repository ↗
+                    </a>
+
+                    <button class="text-button open-gallery"
+                            type="button" data-gallery="skython">
+                        View gallery +
+                    </button>
+                </div>
+            </div>
+        </article>
+
+
+        <!-- PROJECT 02: PINGPONG -->
+        <article class="glass-card project-card reveal">
+
+            <div class="project-media slideshow" data-gallery="pingpong">
+                <img class="slide-image"
+                     src="assets/projects/pingpong/pingpong.png"
+                     alt="PingPong game screenshot">
+
+                <div class="slide-overlay">
+                    <span>PYTHON · OPENGL</span>
+                    <span class="slide-counter">1 / 1</span>
+                </div>
+
+                <button class="slide-arrow slide-prev" type="button"
+                        aria-label="Previous PingPong image">‹</button>
+
+                <button class="slide-arrow slide-next" type="button"
+                        aria-label="Next PingPong image">›</button>
+
+                <div class="slide-dots"></div>
+            </div>
+
+            <div class="project-content">
+                <div class="project-topline">
+                    <span class="project-number">02</span>
+                    <span class="project-status status-progress">
+                        In development
+                    </span>
+                </div>
+
+                <h3>PingPong</h3>
+
+                <p>
+                    A two-player Pong-style game built with Python and OpenGL,
+                    featuring basic ball movement and paddle mechanics.
+                    The project is still under development.
+                </p>
+
+                <div class="tag-list">
+                    <span>Python</span>
+                    <span>OpenGL</span>
+                    <span>Game development</span>
+                </div>
+
+                <div class="project-actions">
+                    <a href="https://github.com/inizh/PingPong"
+                       target="_blank" rel="noopener noreferrer">
+                        GitHub repository ↗
+                    </a>
+
+                    <button class="text-button open-gallery"
+                            type="button" data-gallery="pingpong">
+                        View gallery +
+                    </button>
+                </div>
+            </div>
+        </article>
+
+
+        <!-- PROJECT 03: OBSTACLE-AVOIDING FIREFIGHTING BOT -->
+        <!-- BLAZE WARRIORS is the TEAM NAME, not another project. -->
+        <!-- Add all robot photographs to the blazeImages array in script.js. -->
+
+        <article class="glass-card project-card reveal">
+
+            <div class="project-media slideshow" data-gallery="blaze">
+
+                <!-- Reusing your existing IoT robot car photograph.
+                     Keep this path unless you move the image. -->
+                <img class="slide-image"
+                     src="assets/projects/iot/iot-robot-car.jpg"
+                     alt="Obstacle-avoiding firefighting robot">
+
+                <div class="slide-overlay">
+                    <span>ROBOTICS · FIRE SAFETY</span>
+                    <span class="slide-counter">1 / 1</span>
+                </div>
+
+                <button class="slide-arrow slide-prev" type="button"
+                        aria-label="Previous robot image">‹</button>
+
+                <button class="slide-arrow slide-next" type="button"
+                        aria-label="Next robot image">›</button>
+
+                <div class="slide-dots"></div>
+            </div>
+
+            <div class="project-content">
+
+                <div class="project-topline">
+                    <span class="project-number">03</span>
+                    <span class="project-status status-award">
+                        First prize
+                    </span>
+                </div>
+
+                <h3>Obstacle-Avoiding Firefighting Bot</h3>
+
+                <p>
+                    A robotics project designed to navigate around obstacles,
+                    detect a fire source and activate a water-pump mechanism
+                    to help extinguish it. Developed as part of Team
+                    BLAZE WARRIORS, the project won first prize in a
+                    department-level inter-year competition.
+                </p>
+
+                <div class="tag-list">
+                    <span>Robotics</span>
+                    <span>Sensors</span>
+                    <span>Embedded Systems</span>
+                    <span>Electronics</span>
+                    <span>Fire Safety</span>
+                </div>
+
+                <div class="project-actions">
+                    <span class="project-note">
+                        Team: BLAZE WARRIORS
+                    </span>
+
+                    <button class="text-button open-gallery"
+                            type="button" data-gallery="blaze">
+                        View robot gallery +
+                    </button>
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- PROJECT 04: DIY SOUNDBAR -->
+        <!-- Add more soundbar photographs to soundbarImages in script.js. -->
+
+        <article class="glass-card project-card reveal">
+
+            <div class="project-media slideshow" data-gallery="soundbar">
+
+                <img class="slide-image"
+                     src="assets/projects/soundbar/soundbar.jpg"
+                     alt="DIY soundbar project">
+
+                <div class="slide-overlay">
+                    <span>DIY AUDIO BUILD</span>
+                    <span class="slide-counter">1 / 2</span>
+                </div>
+
+                <button class="slide-arrow slide-prev" type="button"
+                        aria-label="Previous soundbar image">‹</button>
+
+                <button class="slide-arrow slide-next" type="button"
+                        aria-label="Next soundbar image">›</button>
+
+                <div class="slide-dots"></div>
+            </div>
+
+            <div class="project-content">
+
+                <div class="project-topline">
+                    <span class="project-number">04</span>
+                    <span class="project-status">Electronics</span>
+                </div>
+
+                <h3>DIY Soundbar</h3>
+
+                <p>
+                    A personal electronics project exploring audio hardware,
+                    speaker construction and practical circuit assembly.
+                </p>
+
+                <div class="tag-list">
+                    <span>Electronics</span>
+                    <span>Audio</span>
+                    <span>DIY</span>
+                </div>
+
+                <div class="project-actions">
+                    <span class="project-note">Hands-on build</span>
+
+                    <button class="text-button open-gallery"
+                            type="button" data-gallery="soundbar">
+                        View gallery +
+                    </button>
+                </div>
+
+            </div>
+        </article>
+
+    </div>
+</section>
+
+        <!-- CREATIVE SECTION: music and FL Studio photographs -->
+        <section class="section container" id="creative">
+            <div class="section-heading reveal">
+                <p class="eyebrow">04 / BEYOND CODE</p>
+                <h2>Technology meets <span>creativity.</span></h2>
+            </div>
+            <div class="creative-grid">
+                <article class="glass-card creative-card reveal">
+                    <div class="creative-media slideshow" data-gallery="music">
+                        <img class="slide-image" src="assets/music/music-composition.jpg" alt="Music composition">
+                        <div class="slide-overlay"><span>MUSIC COMPOSITION</span><span class="slide-counter">1 / 2</span></div>
+                        <button class="slide-arrow slide-prev" type="button" aria-label="Previous music image">‹</button>
+                        <button class="slide-arrow slide-next" type="button" aria-label="Next music image">›</button>
+                        <div class="slide-dots" aria-label="Music slideshow indicators"></div>
+                    </div>
+                    <div class="creative-copy">
+                        <span class="eyebrow">MUSIC & SOUND</span>
+                        <h3>Composer & Keyboardist</h3>
+                        <p>I compose music, experiment with sounds and play keyboard at events. Music is an important creative part of my life.</p>
+                        <button class="text-button open-gallery" type="button" data-gallery="music">Explore music gallery +</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+ 
+        <!-- EDUCATION -->
+        <section class="section container" id="education">
+            <div class="section-heading reveal">
+                <p class="eyebrow">05 / EDUCATION</p>
+                <h2>My learning <span>journey.</span></h2>
+            </div>
+            <div class="timeline">
+                <article class="glass-card timeline-card reveal">
+                    <span class="timeline-dot"></span>
+                    <span class="timeline-date">2025 — 2028 · EXPECTED</span>
+                    <h3>B.Sc. Computer Technology</h3>
+                    <h4>PSG College of Arts and Science</h4>
+                    <p>Three-year undergraduate degree · Currently in second year</p>
+                    <p class="score-line">Current academic score: <strong>87%</strong></p>
+                </article>
+                <article class="glass-card timeline-card reveal">
+                    <span class="timeline-dot"></span>
+                    <span class="timeline-date">SCHOOL EDUCATION</span>
+                    <h3>SVGV Matriculation Higher Secondary School</h3>
+                    <h4>Karamadai, Tamil Nadu</h4>
+                </article>
+            </div>
+        </section>
+ 
+        <!-- CERTIFICATES: certificate image list is in script.js -->
+        <section class="section container" id="certificates">
+            <div class="section-heading reveal">
+                <p class="eyebrow">06 / CERTIFICATIONS & RECOGNITION</p>
+                <h2>Learning, building <span>and participating.</span></h2>
+                <p class="section-intro">Select a certificate to view it in a larger preview.</p>
+            </div>
+            <div class="certificate-grid" id="certificateGrid">
+                <!-- Certificate cards are generated from certificateItems in script.js.
+                     To add a certificate, add one item to that array and place its image in assets/certificates/. -->
+            </div>
+        </section>
+ 
+        <!-- ACHIEVEMENTS -->
+        <section class="section container" id="achievements">
+            <div class="section-heading reveal">
+                <p class="eyebrow">07 / ACHIEVEMENTS</p>
+                <h2>Milestones worth <span>remembering.</span></h2>
+            </div>
+            <div class="achievement-grid">
+                <article class="glass-card achievement-card reveal">
+                    <span class="achievement-icon">🏆</span>
+                    <h3>First Prize — BLAZE WARRIORS</h3>
+                    <p>Department-level inter-year competition for the obstacle-avoiding and fire-killing robot project.</p>
+                </article>
+                <article class="glass-card achievement-card reveal">
+                    <span class="achievement-icon">🥇</span>
+                    <h3>First Prize — CT TECH WAR'26</h3>
+                    <p>Technical Hunt / technical quiz conducted among first-, second- and third-year students at PSGCAS.</p>
+                </article>
+                <article class="glass-card achievement-card reveal">
+                    <span class="achievement-icon">✦</span>
+                    <h3>PROTOFEST'26</h3>
+                    <p>Certificate of Appreciation from PSG College of Arts and Science.</p>
+                </article>
+            </div>
+        </section>
+ 
+        <!-- CONTACT -->
+        <section class="section container" id="contact">
+            <div class="contact-panel glass-card reveal">
+                <p class="eyebrow">08 / CONTACT</p>
+                <h2>Have an idea? <span>Let's connect.</span></h2>
+                <p>I'm a fresher interested in learning, building projects and exploring opportunities in the IT field.</p>
+                <div class="contact-actions">
+                    <a class="button button-primary" href="mailto:josephdanieljd2007@gmail.com">Send me an email ↗</a>
+                    <a class="button button-ghost" href="https://linkedin.com/in/joseph-daniel-psgcas" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                    <a class="button button-ghost" href="https://github.com/JD-2572007" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+                <p class="contact-email">josephdanieljd2007@gmail.com</p>
+            </div>
+        </section>
+    </main>
+ 
+    <!-- Gallery modal: JavaScript fills this with the selected gallery's images -->
+    <div class="gallery-modal" id="galleryModal" aria-hidden="true">
+        <div class="gallery-backdrop" data-close-gallery></div>
+        <div class="gallery-dialog" role="dialog" aria-modal="true" aria-label="Project image gallery">
+            <button class="modal-close" type="button" aria-label="Close gallery" data-close-gallery>×</button>
+            <p class="eyebrow" id="modalEyebrow">PROJECT GALLERY</p>
+            <h2 id="modalTitle">Gallery</h2>
+            <div class="modal-image-wrap">
+                <button class="modal-arrow" id="modalPrev" type="button" aria-label="Previous image">‹</button>
+                <img id="modalImage" src="" alt="">
+                <button class="modal-arrow" id="modalNext" type="button" aria-label="Next image">›</button>
+            </div>
+            <p class="modal-caption" id="modalCaption"></p>
+            <div class="modal-dots" id="modalDots"></div>
+        </div>
+    </div>
+ 
+    <!-- Footer -->
+    <footer class="site-footer container">
+        <a class="brand" href="#home">JD<span>.</span></a>
+        <p>Designed and built by Joseph Daniel J.</p>
+        <p>© <span id="currentYear"></span> · All rights reserved.</p>
+        <a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
+    </footer>
+ 
+    <!-- Dummy resume button kept intentionally without a backend or resume file. -->
+    <button class="resume-float" id="resumeButton" type="button">Resume <span>↓</span></button>
+ 
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
